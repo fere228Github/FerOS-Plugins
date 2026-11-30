@@ -1,0 +1,19 @@
+﻿{
+    "apps":  [
+                 {
+                     "url":  "https://github.com/fere228Github/FerOS-Plugins/releases/download/v1/FerOSPluginSample.apk",
+                     "id":  "com.feros.plugin.sample",
+                     "filename":  "FerOSPluginSample.apk",
+                     "size":  12702,
+                     "version":  "1.0",
+                     "description":  "Пример плагина API v1: отвечает на ping",
+                     "author":  "FerOS",
+                     "name":  "FerOS Sample Plugin",
+                     "sha256":  "2bfb989492aa92432aae30753ae4c2fcc1e6c0d7a3e72c37142a7d011040cba3",
+                     "min_api":  1
+                 }
+             ],
+    "api":  1,
+    "repo":  "FerOS-Plugins",
+    "updated":  "2026-11-30"
+}
